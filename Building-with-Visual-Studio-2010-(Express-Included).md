@@ -10,6 +10,7 @@ Oh, and can't forget [this guide](https://github.com/vgmtrans/vgmtrans/wiki/Buil
 # Goals
 * Visual Studio 2010 SP1
 * Windows SDK 7.1 (if using Express and attempting to build x64 binaries)
+* Windows Driver Kit 7.1 for ATL headers (if using Express)
 
 ## Steps
 1. Install your favorite edition Visual Studio 2010. Reboot if necessary.
